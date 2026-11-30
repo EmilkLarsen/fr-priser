@@ -1,12 +1,12 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "chains": {
   "bricodepot_fr": {
    "products": 28125,
    "price_changes": 0,
    "suspicious_changes": 0,
-   "expired": 2,
-   "seconds": 12912.9
+   "expired": 0,
+   "seconds": 13271.0
   }
  }
 }
